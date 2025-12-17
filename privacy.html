@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Kaizen Prompt</title>
+  <style>
+    :root {
+      --bg-primary: #0a0a0a;
+      --bg-secondary: #141414;
+      --text-primary: #ffffff;
+      --text-secondary: #a0a0a0;
+      --accent: #667eea;
+      --border: #2a2a2a;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+      padding-bottom: 30px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .last-updated {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin: 40px 0 20px;
+      color: var(--text-primary);
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-size: 1.1rem;
+      margin: 25px 0 15px;
+      color: var(--accent);
+    }
+
+    p {
+      margin-bottom: 15px;
+      color: var(--text-secondary);
+    }
+
+    ul, ol {
+      margin: 15px 0;
+      padding-left: 25px;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .highlight-box {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+
+    .not-collected {
+      color: #ef4444;
+    }
+
+    .may-share {
+      color: #22c55e;
+    }
+
+    footer {
+      margin-top: 60px;
+      padding-top: 30px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 1.8rem; }
+      h2 { font-size: 1.3rem; }
+      .container { padding: 20px 15px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="last-updated">Last Updated: December 2025</p>
+    </header>
+
+    <section>
+      <h2>Overview</h2>
+      <p>Kaizen Prompt is a Chrome extension that helps improve your AI prompts. This privacy policy explains how we collect, use, and protect your data.</p>
+    </section>
+
+    <section>
+      <h2>Data We Collect</h2>
+
+      <h3>1. Anonymous User Identification</h3>
+      <ul>
+        <li>We use Firebase Anonymous Authentication to generate a unique, anonymous user ID</li>
+        <li>This ID is used solely for tracking usage quotas and subscription status</li>
+        <li>No personally identifiable information is collected</li>
+      </ul>
+
+      <h3>2. Usage Statistics</h3>
+      <ul>
+        <li>Number of prompt improvements requested per day</li>
+        <li>Processing time for improvements</li>
+        <li>Feature usage (templates, shortcuts)</li>
+        <li>This data helps us improve the service quality</li>
+      </ul>
+
+      <h3>3. User-Created Content</h3>
+      <ul>
+        <li>Prompt templates you create are stored locally in your browser using Chrome Storage API</li>
+        <li>Templates are NOT synced to our servers</li>
+        <li>User settings (preferences) are synced across your Chrome browsers using Chrome Sync Storage</li>
+      </ul>
+
+      <h3>4. Subscription Information (Pro Users Only)</h3>
+      <ul>
+        <li>Stripe customer ID (for payment processing)</li>
+        <li>Subscription status and plan type</li>
+        <li>Stored securely in Firebase Firestore with encryption</li>
+      </ul>
+
+      <h3>5. Affiliate Link Tracking</h3>
+      <ul>
+        <li>We track clicks on affiliate links to recommended tools</li>
+        <li>No personal information is collected from these clicks</li>
+        <li>Used only for measuring link performance</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How We Use Your Data</h2>
+      <ol>
+        <li><strong>Provide the Service</strong>: Process your prompts to deliver improvements</li>
+        <li><strong>Enforce Quotas</strong>: Track daily usage limits for free users</li>
+        <li><strong>Manage Subscriptions</strong>: Verify Pro subscription status</li>
+        <li><strong>Improve Quality</strong>: Analyze usage patterns to enhance features</li>
+        <li><strong>Support</strong>: Help diagnose issues if you contact us</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Data We Do NOT Collect</h2>
+      <div class="highlight-box">
+        <ul>
+          <li class="not-collected">Your name, email, or personal details (unless you contact support)</li>
+          <li class="not-collected">Browsing history outside of supported AI platforms</li>
+          <li class="not-collected">Content of your AI conversations</li>
+          <li class="not-collected">Prompts after processing (not stored on servers)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Third-Party Services</h2>
+
+      <h3>Google Firebase</h3>
+      <ul>
+        <li><strong>Purpose</strong>: Authentication, cloud functions, data storage</li>
+        <li><strong>Data Shared</strong>: Anonymous user ID, usage statistics, subscription status</li>
+        <li><strong>Privacy Policy</strong>: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+      </ul>
+
+      <h3>Google Gemini API</h3>
+      <ul>
+        <li><strong>Purpose</strong>: AI processing for prompt improvements</li>
+        <li><strong>Data Shared</strong>: Your prompts (processed in real-time, not stored)</li>
+        <li><strong>Privacy Policy</strong>: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+      </ul>
+
+      <h3>Stripe</h3>
+      <ul>
+        <li><strong>Purpose</strong>: Payment processing for Pro subscriptions</li>
+        <li><strong>Data Shared</strong>: Payment information (handled entirely by Stripe)</li>
+        <li><strong>Privacy Policy</strong>: <a href="https://stripe.com/privacy" target="_blank" rel="noopener">stripe.com/privacy</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Data Storage and Security</h2>
+
+      <h3>Local Storage (Your Browser)</h3>
+      <ul>
+        <li>Prompt templates</li>
+        <li>User preferences</li>
+        <li>Cached subscription status (temporary)</li>
+      </ul>
+
+      <h3>Cloud Storage (Firebase)</h3>
+      <ul>
+        <li>Anonymous user ID</li>
+        <li>Usage counts (daily)</li>
+        <li>Subscription status (Pro users)</li>
+        <li>All data encrypted in transit (HTTPS) and at rest</li>
+      </ul>
+
+      <h3>Data Retention</h3>
+      <ul>
+        <li>Usage statistics: 90 days</li>
+        <li>Subscription data: Until cancellation + 30 days</li>
+        <li>Local templates: Until you delete them or uninstall the extension</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Your Rights</h2>
+
+      <h3>Access</h3>
+      <ul>
+        <li>You can view your local data using Chrome DevTools (Storage tab)</li>
+        <li>Contact us to request server-side data associated with your user ID</li>
+      </ul>
+
+      <h3>Deletion</h3>
+      <ul>
+        <li>Uninstall the extension to delete local data</li>
+        <li>Contact us to request deletion of server-side data</li>
+      </ul>
+
+      <h3>Opt-Out</h3>
+      <ul>
+        <li>Disable specific features in extension settings</li>
+        <li>Uninstall the extension to stop all data collection</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Data Sharing</h2>
+      <div class="highlight-box">
+        <p><strong>We do NOT:</strong></p>
+        <ul>
+          <li class="not-collected">Sell your data</li>
+          <li class="not-collected">Share data with advertisers</li>
+          <li class="not-collected">Use data for purposes other than providing the service</li>
+        </ul>
+
+        <p style="margin-top: 20px;"><strong>We MAY share data:</strong></p>
+        <ul>
+          <li class="may-share">With service providers (Firebase, Stripe) to operate the service</li>
+          <li class="may-share">If required by law or legal process</li>
+          <li class="may-share">To protect our rights or prevent fraud</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Children's Privacy</h2>
+      <p>This extension is not intended for users under 13 years of age. We do not knowingly collect data from children.</p>
+    </section>
+
+    <section>
+      <h2>Changes to This Policy</h2>
+      <p>We may update this privacy policy. Changes will be posted with a new "Last Updated" date. Continued use of the extension after changes constitutes acceptance.</p>
+    </section>
+
+    <section>
+      <h2>Contact Us</h2>
+      <p>If you have questions about this privacy policy or your data:</p>
+      <ul>
+        <li><strong>Email</strong>: <a href="mailto:support@kaizen-prompt.com">support@kaizen-prompt.com</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Compliance</h2>
+      <p>This extension complies with:</p>
+      <ul>
+        <li>Chrome Web Store Developer Program Policies</li>
+        <li>Google API Services User Data Policy</li>
+        <li>GDPR (EU users)</li>
+        <li>CCPA (California users)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Consent</h2>
+      <p>By installing and using Kaizen Prompt, you consent to this privacy policy.</p>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Kaizen Prompt. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
